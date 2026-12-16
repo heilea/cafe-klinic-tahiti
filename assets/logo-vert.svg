@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Café Klinic Tahiti">
+  <circle cx="32" cy="32" r="32" fill="#10241f"/>
+  <circle cx="32" cy="32" r="20" fill="none" stroke="#efe8d8" stroke-width="7" stroke-dasharray="5.2 5.2"/>
+  <circle cx="32" cy="32" r="17" fill="none" stroke="#efe8d8" stroke-width="3"/>
+  <ellipse cx="32" cy="32" rx="8" ry="11" transform="rotate(35 32 32)" fill="#efe8d8"/>
+  <path d="M27.5 40.5c4-4 5-9 9-17" fill="none" stroke="#10241f" stroke-width="2" stroke-linecap="round"/>
+</svg>
