@@ -146,7 +146,7 @@
             <li>TODO : horaires</li>
           </ul>
         </div>
-        <form id="devis" action="https://formspree.io/f/TODO" method="POST" novalidate>
+        <form id="devis" data-wa="68987331177" data-mail="cafeklinictahiti@gmail.com" novalidate>
           <label>Nom<input name="nom" required autocomplete="name"></label>
           <label>Téléphone ou email<input name="contact" required autocomplete="tel"></label>
           <div class="row">
@@ -154,9 +154,9 @@
             <label>Modèle<input name="modele"></label>
           </div>
           <label>La panne<textarea name="panne" rows="4" required></textarea></label>
-          <input class="hp" type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true">
-          <button class="btn" type="submit">Envoyer</button>
-          <p class="note">Vos données servent uniquement à répondre à votre demande.</p>
+          <button class="btn" type="button" data-send="wa">Envoyer par WhatsApp</button>
+          <button class="btn btn-alt" type="button" data-send="mail">Envoyer par email</button>
+          <p class="note">Une photo de la panne ? Envoyez-la ensuite sur WhatsApp. Rien n'est enregistré sur ce site.</p>
           <p id="form-status" role="status" aria-live="polite"></p>
         </form>
       </div>

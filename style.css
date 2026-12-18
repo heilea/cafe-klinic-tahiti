@@ -80,6 +80,8 @@ input,textarea{font:400 1rem var(--body);text-transform:none;letter-spacing:0;pa
 input:focus,textarea:focus{outline:3px solid var(--wine);outline-offset:1px}
 form .btn{background:var(--wine);color:var(--cream)!important;border-color:var(--wine)}
 form .btn:hover{background:transparent;color:var(--wine)!important}
+form .btn.btn-alt{background:transparent;color:var(--wine)!important;border-color:var(--wine)}
+form .btn.btn-alt:hover{background:var(--wine);color:var(--cream)!important}
 .row{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
 .hp{position:absolute;left:-9999px}
 .note{font-size:.85rem;color:var(--muted);margin:0}
